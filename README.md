@@ -1,5 +1,5 @@
 # Hello There  !
-My name is Jan, I'm currently studying cybersecurity in engineering school and work as an apprentice in the Platform team at Free Mobile.
+My name is Jan, I'm currently studying cybersecurity in engineering school and work as an apprentice in the team responsible for the IaaS infrastructure at Free, an French ISP.
 
 ## Interrests
 My main interrests are infrastructure architecture, automation and observability using the Grafana Stack.<br>
